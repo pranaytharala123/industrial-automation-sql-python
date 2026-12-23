@@ -1,0 +1,4 @@
+Tag,Equipment,Source,Use
+Reactor.Temperature,Reactor,PLC/DCS via OPC UA,Trend and high alarm
+Packaging.Jam,Packaging,PLC,Downtime report
+Utility.Pressure,Utility,PLC,Trend and alarm history
