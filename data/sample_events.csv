@@ -1,0 +1,5 @@
+equipment,alarm,active_at,cleared_at,quality
+Reactor,High Temperature,2026-12-01T08:00:00,2026-12-01T08:12:00,Good
+Reactor,High Temperature,2026-12-01T09:00:00,2026-12-01T09:06:00,Good
+Packaging,Conveyor Jam,2026-12-01T10:00:00,2026-12-01T10:04:00,Good
+Utility,Sensor Fault,2026-12-01T11:00:00,2026-12-01T11:02:00,Bad
