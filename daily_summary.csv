@@ -1,0 +1,3 @@
+equipment,alarm,alarm_count,downtime_minutes
+Reactor,High Temperature,2,18.0
+Packaging,Conveyor Jam,1,4.0
