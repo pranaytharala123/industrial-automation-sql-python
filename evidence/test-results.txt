@@ -1,0 +1,9 @@
+test_summary_excludes_bad_quality (test_historian.Tests.test_summary_excludes_bad_quality) ... /home/hatch/workspace/github-automation/industrial-automation-sql-python/src/historian.py:15: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/hatch/workspace/github-automation/industrial-automation-sql-python/data/sample_events.csv' mode='r' encoding='UTF-8'>
+  rows=list(csv.DictReader(open(csv_path)))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+OK
